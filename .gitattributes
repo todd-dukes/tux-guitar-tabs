@@ -1,0 +1,2 @@
+*.tg binary
+*.tg -diff -merge
